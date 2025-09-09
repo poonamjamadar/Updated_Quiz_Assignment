@@ -1,0 +1,44 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+}
+main {
+  flex: 1; /* Push footer down */
+}
+
+.card-banner {
+  height: 120px;
+  border-top-left-radius: 0.25rem;
+  border-top-right-radius: 0.25rem;
+}
+
+.gradient-1 {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.gradient-2 {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+.card-gradient-1 {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+}
+
+.card-gradient-2 {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  color: #fff;
+}
+
+.card-gradient-1 .card-title,
+.card-gradient-2 .card-title,
+.card-gradient-1 .card-text,
+.card-gradient-2 .card-text {
+  color: #ffffff;
+}

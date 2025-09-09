@@ -1,0 +1,102 @@
+{
+  "quizTitle": "Quiz",
+  "courseName": "Python Developer",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which keyword is used to define a function in Python?",
+      "options": ["func", "def", "function", "lambda"],
+      "answer": "def",
+      "type": "MCQ",
+      "explanation": "In Python, the 'def' keyword is used to define a function.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "question": "What is the output of: print(2 ** 3 ** 2)?",
+      "options": ["64", "512", "256", "None of these"],
+      "answer": "512",
+      "type": "MCQ",
+      "explanation": "Exponentiation is evaluated right-to-left: 3**2=9, then 2**9=512.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 3,
+      "question": "Which of these is an immutable data type in Python?",
+      "options": ["List", "Set", "Dictionary", "Tuple"],
+      "answer": "Tuple",
+      "type": "MCQ",
+      "explanation": "Tuples are immutable, meaning their elements cannot be changed.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 4,
+      "question": "Which symbol is used for comments in Python?",
+      "options": ["//", "#", "/* */", "*"],
+      "answer": "#",
+      "type": "MCQ",
+      "explanation": "In Python, '#' is used for single-line comments.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 5,
+      "question": "What is the correct file extension for Python files?",
+      "options": [".pyth", ".pt", ".pyt", ".py"],
+      "answer": ".py",
+      "type": "MCQ",
+      "explanation": "Python source files use the '.py' extension.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 6,
+      "question": "Which function is used to get user input in Python 3?",
+      "options": ["raw_input()", "scan()", "input()", "read()"],
+      "answer": "input()",
+      "type": "MCQ",
+      "explanation": "The 'input()' function is used to take user input in Python 3.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "question": "Which of these is a Python web framework?",
+      "options": ["Django", "React", "Angular", "Laravel"],
+      "answer": "Django",
+      "type": "MCQ",
+      "explanation": "Django is a popular Python web framework for rapid development.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 8,
+      "question": "Which operator is used for exponentiation in Python?",
+      "options": ["^", "**", "exp()", "//"],
+      "answer": "**",
+      "type": "MCQ",
+      "explanation": "The '**' operator is used for exponentiation in Python.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "question": "What is the default value of a variable if not initialized?",
+      "options": ["0", "None", "Null", "Undefined"],
+      "answer": "None",
+      "type": "MCQ",
+      "explanation": "In Python, variables have no default value unless assigned. 'None' represents no value.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 10,
+      "question": "What does PEP stand for in Python?",
+      "options": [
+        "Python Event Processing",
+        "Python Enhancement Proposal",
+        "Programming Enhancement Plan",
+        "Python Execution Process"
+      ],
+      "answer": "Python Enhancement Proposal",
+      "type": "MCQ",
+      "explanation": "PEP stands for Python Enhancement Proposal, which documents new features.",
+      "difficulty": "Medium"
+    }
+  ]
+}
+
